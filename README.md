@@ -20,4 +20,4 @@ I build reliable data pipelines on **Azure Databricks** and **Microsoft Fabric**
 | [global-market-segmentation](https://github.com/n-jag/global-market-segmentation) | Retail market segmentation with leakage-free ML validation (MSc dissertation, rebuilt) |
 
 ## Get in touch
-Find me on [LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE](https://www.linkedin.com/in/jagathesan-natarajan/).
+Find me on [LinkedIn](https://www.linkedin.com/in/jagathesan-natarajan/).
